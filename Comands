@@ -1,0 +1,7 @@
+-- Define o tamanho de cada parte (chunk) quando o AWS CLI faz upload multipart para o S3.
+-- Nesse caso cada parte enviada terá 128 MB
+aws configure set default.s3.multipart_chunksize 128MB
+
+
+-- Define quantas requisições simultâneas o AWS CLI pode fazer para o S3.
+aws configure set default.s3.max_concurrent_requests 20
