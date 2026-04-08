@@ -8,3 +8,6 @@ aws configure set default.s3.max_concurrent_requests 20
 
 --Autentica no aws cli sem abrir o navegador automaticamente e validando por código
 aws configure sso --use-device-code
+
+-- Sincronizar os arquivos da pasta local com o bucket s3 na aws
+aws s3 sync H:\BACKUP_SRV2042 s3://bkp-prd-cnseg/BACKUP_SRV2042 --profile joao.silveira
